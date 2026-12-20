@@ -1,0 +1,85 @@
+<!-- 3)HTML-ში შექმენით:
+- ერთი h1 — „ფილმების კატალოგი“.
+- 7 ფილმის ბარათი კლასით movie.
+- თითოეულ ბარათში:
+    - h2 — ფილმის სახელი.
+    - p — გამოშვების წელი.
+    - p — ჟანრი.
+    - p — რეიტინგი.
+- ერთი დამატებითი div კლასით description, რომელშიც გამოიყენებთ b, i და u თეგებს.
+JavaScript-ში შეასრულეთ:
+1. წამოიღეთ ყველა ფილმი querySelectorAll()-ით.
+2. for ციკლით გამოიტანეთ თითოეული ფილმის სახელი და მისი ინდექსი.
+3. getElementsByTagName()-ით წამოიღეთ ყველა h2 და გამოიტანეთ მათი რაოდენობა და ტექსტები.
+4. getElementsByClassName()-ით წამოიღეთ ყველა movie და გამოიტანეთ თითოეული ბარათის სრული HTML კოდი.
+5. description ელემენტზე გამოიტანეთ innerText, textContent და innerHTML. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ფილმების კატალოგი</title>
+</head>
+<body>
+    <h1>ფილმების კატალოგი</h1>
+
+    <div class="movie">
+        <h2>Avengers: Endgame</h2>
+        <p>Year: 2019</p>
+        <p>Genre: Action, Sci-Fi</p>
+        <p>Rating: 8.4</p>
+    </div>
+
+    <div class="movie">
+        <h2>Spider-Man: No Way Home</h2>
+        <p>Year: 2021</p>
+        <p>Genre: Action, Adventure</p>
+        <p>Rating: 8.2</p>
+    </div>
+
+    <div class="movie">
+        <h2>Avatar</h2>
+        <p>Year: 2009</p>
+        <p>Genre: Sci-Fi, Adventure</p>
+        <p>Rating: 7.9</p>
+    </div>
+
+    <div class="movie">
+        <h2>Interstellar</h2>
+        <p>Year: 2014</p>
+        <p>Genre: Sci-Fi, Drama</p>
+        <p>Rating: 8.7</p>
+    </div>
+
+    <div class="movie">
+        <h2>Iron Man</h2>
+        <p>Year: 2008</p>
+        <p>Genre: Action, Sci-Fi</p>
+        <p>Rating: 7.9</p>
+    </div>
+
+    <div class="movie">
+        <h2>The Batman</h2>
+        <p>Year: 2022</p>
+        <p>Genre: Action, Crime</p>
+        <p>Rating: 7.8</p>
+    </div>
+
+    <div class="movie">
+        <h2>Doctor Strange</h2>
+        <p>Year: 2016</p>
+        <p>Genre: Fantasy, Action</p>
+        <p>Rating: 7.5</p>
+    </div>
+
+    <div class="description">
+        <b>Movie Catalog</b>
+        <i>Discover interesting movies</i>
+        <u>Choose your favorite film</u>
+    </div>
+
+    <script src="hw3.js"></script>
+</body>
+</html>

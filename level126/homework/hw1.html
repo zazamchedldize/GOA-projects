@@ -1,0 +1,44 @@
+<!-- 1)HTML-ში შექმენით შემდეგი ელემენტები:
+- ერთი h1 სათაურით „მოსწავლეების სია“.
+- 5 p თეგი, რომლებსაც ექნებათ საერთო კლასი student.
+- 3 h2 თეგი, რომლებსაც ექნებათ კლასი grade.
+- ერთი div კლასით info, რომელშიც იქნება რამდენიმე HTML თეგი (b, i, p).
+JavaScript-ში შეასრულეთ:
+1. წამოიღეთ ყველა მოსწავლის p თეგი getElementsByClassName()-ით.
+2. for ციკლით გამოიტანეთ თითოეული მოსწავლის ტექსტი კონსოლში.
+3. თითოეულ მოსწავლეს მიუწერეთ მისი რიგითი ნომერი (ინდექსის გამოყენებით).
+4. querySelectorAll()-ით წამოიღეთ ყველა h2 თეგი და for ციკლით გამოიტანეთ მათი ტექსტები.
+5. info კლასის მქონე ელემენტიდან გამოიტანეთ:
+    - innerText
+    - textContent
+    - innerHTML -->
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>მოსწავლეების სია</h1>
+
+    <p class="student">Zaza</p>
+    <p class="student">Giorgi</p>
+    <p class="student">Luka</p>
+    <p class="student">Lasha</p>
+    <p class="student">Saba</p>
+
+    <h2 class="grade">10</h2>
+    <h2 class="grade">10</h2>
+    <h2 class="grade">8</h2>
+
+    <div class="info">
+        <b>მოსწავლეების ინფორმაცია</b>
+        <i>ინფორმაცია კლასის შესახებ</i>
+        <p>კლასში სწავლობს 5 მოსწავლე.</p>
+    </div>
+
+    <script src="hw1.js"></script>
+</body>
+</html>

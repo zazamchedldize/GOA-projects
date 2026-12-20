@@ -1,0 +1,92 @@
+<!-- 4)HTML-ში შექმენით:
+- h1 — „ჩემი ბიბლიოთეკა“.
+- 8 წიგნის ბარათი კლასით book.
+- თითოეულ წიგნს ჰქონდეს:
+    - h2 — წიგნის სახელი.
+    - p — ავტორი.
+    - p — გვერდების რაოდენობა.
+- დამატებით შექმენით 2 div:
+    - library-info
+    - library-rules
+JavaScript-ში შეასრულეთ:
+1. getElementsByClassName()-ით წამოიღეთ ყველა წიგნი.
+2. for ციკლით გამოიტანეთ თითოეული წიგნის ინდექსი და innerText.
+3. querySelectorAll()-ით წამოიღეთ ყველა წიგნის h2.
+4. for ციკლით გამოიტანეთ თითოეული წიგნის სათაური.
+5. getElementsByTagName()-ით წამოიღეთ ყველა p თეგი და გამოიტანეთ მათი ინდექსები და ტექსტები.
+6. library-info ელემენტზე გამოიყენეთ innerHTML.
+7. library-rules ელემენტზე გამოიყენეთ innerText და textContent და შეადარეთ შედეგები -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ჩემი ბიბლიოთეკა</title>
+</head>
+<body>
+    <h1>ჩემი ბიბლიოთეკა</h1>
+
+    <div class="book">
+        <h2>Harry Potter</h2>
+        <p>Author: J.K. Rowling</p>
+        <p>Pages: 350</p>
+    </div>
+
+    <div class="book">
+        <h2>The Hobbit</h2>
+        <p>Author: J.R.R. Tolkien</p>
+        <p>Pages: 310</p>
+    </div>
+
+    <div class="book">
+        <h2>1984</h2>
+        <p>Author: George Orwell</p>
+        <p>Pages: 328</p>
+    </div>
+
+    <div class="book">
+        <h2>Atomic Habits</h2>
+        <p>Author: James Clear</p>
+        <p>Pages: 320</p>
+    </div>
+
+    <div class="book">
+        <h2>The Alchemist</h2>
+        <p>Author: Paulo Coelho</p>
+        <p>Pages: 208</p>
+    </div>
+
+    <div class="book">
+        <h2>It</h2>
+        <p>Author: Stephen King</p>
+        <p>Pages: 1138</p>
+    </div>
+
+    <div class="book">
+        <h2>Dracula</h2>
+        <p>Author: Bram Stoker</p>
+        <p>Pages: 418</p>
+    </div>
+
+    <div class="book">
+        <h2>Frankenstein</h2>
+        <p>Author: Mary Shelley</p>
+        <p>Pages: 280</p>
+    </div>
+
+    <div class="library-info">
+        <b>Welcome to my library!</b>
+        <p>Our library has 8 books.</p>
+    </div>
+
+    <div class="library-rules">
+        <h2>Library Rules</h2>
+        <p>Keep books clean.</p>
+        <p>Return books on time.</p>
+        <p>Respect other readers.</p>
+    </div>
+
+    <script src="hw4.js"></script>
+</body>
+</html>

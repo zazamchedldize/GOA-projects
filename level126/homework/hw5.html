@@ -1,0 +1,80 @@
+<!-- 5)შექმენით HTML გვერდი „სპორტული კლუბის“ შესახებ.
+
+გვერდზე უნდა იყოს:
+- 1 მთავარი h1.
+- 4 სხვადასხვა სპორტის h2.
+- 8 სპორტსმენის p თეგი კლასით athlete.
+- 4 div კლასით team.
+- თითოეულ team-ში უნდა იყოს h3, p, b და i თეგები.
+JavaScript-ში:
+1. ყველა სპორტსმენი წამოიღეთ querySelectorAll()-ით.
+2. for ციკლით გამოიტანეთ ყველა სპორტსმენის ტექსტი და ინდექსი.
+3. ყველა გუნდი წამოიღეთ getElementsByClassName()-ით.
+4. for ციკლით გამოიტანეთ თითოეული გუნდის innerHTML.
+5. ყველა h2 წამოიღეთ getElementsByTagName()-ით.
+6. გამოიტანეთ რამდენი h2 ელემენტია და თითოეულის ტექსტი.
+7. querySelector()-ით წამოიღეთ პირველი გუნდი და გამოიტანეთ მისი innerText, textContent და innerHTML.
+8. გამოიყენეთ Array.from() <--მოიძიეთ /////  და მიღებულ მასივზე map()-ით შექმენით სპორტსმენების სახელების ახალი მასივი. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>სპორტული კლუბი</title>
+</head>
+<body>
+    <h1>სპორტული კლუბი</h1>
+
+    <h2>Football</h2>
+
+    <p class="athlete">Zaza</p>
+    <p class="athlete">Giorgi</p>
+
+    <div class="team">
+        <h3>Football Team</h3>
+        <p>Players: 11</p>
+        <b>Coach: David</b>
+        <i>Champions Team</i>
+    </div>
+
+    <h2>Basketball</h2>
+
+    <p class="athlete">Luka</p>
+    <p class="athlete">Saba</p>
+
+    <div class="team">
+        <h3>Basketball Team</h3>
+        <p>Players: 5</p>
+        <b>Coach: Nika</b>
+        <i>Strong Team</i>
+    </div>
+
+    <h2>Volleyball</h2>
+
+    <p class="athlete">Lasha</p>
+    <p class="athlete">Dato</p>
+
+    <div class="team">
+        <h3>Volleyball Team</h3>
+        <p>Players: 6</p>
+        <b>Coach: Tornike</b>
+        <i>Best Team</i>
+    </div>
+
+    <h2>Boxing</h2>
+
+    <p class="athlete">Guga</p>
+    <p class="athlete">Andria</p>
+
+    <div class="team">
+        <h3>Boxing Team</h3>
+        <p>Players: 4</p>
+        <b>Coach: Giorgi</b>
+        <i>Professional Team</i>
+    </div>
+
+    <script src="hw5.js"></script>
+</body>
+</html>

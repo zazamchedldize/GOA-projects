@@ -1,0 +1,71 @@
+<!-- 2)HTML-ში შექმენით:
+- h1 — „Online Shop“
+- 6 პროდუქტის div, საერთო კლასით product.
+- თითოეულ პროდუქტში:
+    - h2 — პროდუქტის სახელი.
+    - p — პროდუქტის ფასი.
+    - p — პროდუქტის კატეგორია.
+- ერთი div კლასით discount, რომელშიც იქნება რამდენიმე ჩაშენებული HTML თეგი.
+JavaScript-ში შეასრულეთ:
+1. querySelectorAll()-ით წამოიღეთ ყველა პროდუქტი.
+2. for ციკლით გამოიტანეთ თითოეული პროდუქტის innerText.
+3. თითოეული პროდუქტის ინდექსიც გამოიტანეთ.
+4. getElementsByTagName()-ით წამოიღეთ ყველა h2 და გამოიტანეთ მათი ტექსტები.
+5. getElementsByClassName()-ით წამოიღეთ ყველა product ელემენტი და for ციკლით გამოიტანეთ მათი innerHTML.
+6. discount ელემენტზე გამოიყენეთ სამივე თვისება: innerText, textContent, innerHTML. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+</head>
+<body>
+    <h1>Online Shop</h1>
+
+    <div class="product">
+        <h2>Laptop</h2>
+        <p>Price: 2500$</p>
+        <p>Category: Electronics</p>
+    </div>
+
+    <div class="product">
+        <h2>Phone</h2>
+        <p>Price: 1200$</p>
+        <p>Category: Electronics</p>
+    </div>
+
+    <div class="product">
+        <h2>Headphones</h2>
+        <p>Price: 150$</p>
+        <p>Category: Accessories</p>
+    </div>
+
+    <div class="product">
+        <h2>Keyboard</h2>
+        <p>Price: 80$</p>
+        <p>Category: Accessories</p>
+    </div>
+
+    <div class="product">
+        <h2>Watch</h2>
+        <p>Price: 300$</p>
+        <p>Category: Accessories</p>
+    </div>
+
+    <div class="product">
+        <h2>Monitor</h2>
+        <p>Price: 450$</p>
+        <p>Category: Electronics</p>
+    </div>
+
+    <div class="discount">
+        <b>Discount</b>
+        <i>Special Offer</i>
+        <p>20% discount</p>
+    </div>
+
+    <script src="hw2.js"></script>
+</body>
+</html>
